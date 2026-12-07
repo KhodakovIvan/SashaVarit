@@ -10,7 +10,7 @@ import aiohttp
 import xlrd
 import xlwt
 
-XLS_URL = "https://old.edatomsk.ru/backend/toExcel"
+XLS_URL = "https://edatomsk.ru/backend/toExcel"
 ITEMS_URL = "https://www.edatomsk.ru/backend/srvItemsList.php"
 MENU_PAGE_URL = "https://www.edatomsk.ru/"
 PHOTO_BASE = "https://www.edatomsk.ru/images/delivery/items/"
